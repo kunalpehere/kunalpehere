@@ -18,7 +18,7 @@ I enjoy exploring new technologies, solving programming problems, and developing
 ### 👨‍💻 About Me
 
 - 🎓 Computer Engineering graduate from Vishwakarma Institute of Technology, Pune.
-- 💻 Interested in Software Development and Backend Engineering.
+- 💻 Interested in Software Development.
 - 🧠 Practicing Data Structures & Algorithms.
 - 🔬 Experienced in AI/ML research and application development.
 - 🌱 Currently strengthening my skills in backend development, system design, and software engineering.
