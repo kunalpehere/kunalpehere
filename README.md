@@ -1,13 +1,13 @@
 <p align="center">
   <img src="./banner.png"
-       alt="Kunal Pehere - Software Developer"
+       alt="Kunal Pehere - Software Engineer"
        width="100%" />
 </p>
 
 
 # Hi, I'm Kunal Pehere 👋
 
-### Computer Engineering Graduate | Aspiring Software Developer
+### Computer Engineering Graduate | Aspiring Software Engineer
 
 I'm a Computer Engineering graduate interested in building practical software applications, backend systems, and AI-powered solutions.
 
@@ -18,7 +18,7 @@ I enjoy exploring new technologies, solving programming problems, and developing
 ### 👨‍💻 About Me
 
 - 🎓 Computer Engineering graduate from Vishwakarma Institute of Technology, Pune.
-- 💻 Interested in Software Development.
+- 💻 Interested in Software Engineering.
 - 🧠 Practicing Data Structures & Algorithms.
 - 🔬 Experienced in AI/ML research and application development.
 - 🌱 Currently strengthening my skills in backend development, system design, and software engineering.
